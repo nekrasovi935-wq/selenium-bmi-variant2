@@ -1,0 +1,7 @@
+[
+    {"height_m": 1.70, "weight_kg": 60, "expected_bmi": 20.8},
+    {"height_m": 1.75, "weight_kg": 70, "expected_bmi": 22.9},
+    {"height_m": 1.80, "weight_kg": 80, "expected_bmi": 24.7},
+    {"height_m": 1.65, "weight_kg": 50, "expected_bmi": 18.4},
+    {"height_m": 1.60, "weight_kg": 70, "expected_bmi": 27.3}
+]
